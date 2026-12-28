@@ -1,13 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Raviraj Savaliya, Senior AI Engineer. Outcomes people actually use.">
-</picture>
-
 # Hi, I'm Ravi 👋
 
 **📍 Montreal | 🤖 Agent builder | 🚀 Founder of Zynapse**
 
-By day I build AI agents for telecom networks at **B-Yond**. On weekends I build **Zynapse Meet**.
+I'm Raviraj Savaliya, a Senior AI Engineer. I help organizations turn AI into **outcomes people actually use**, not demos they remember.
+
+By day I build AI agents for telecom networks at **B-Yond**. On weekends I build **Zynapse Meet**, an AI meeting assistant, as its sole technical founder. I've also built AI for live TV, finance and healthcare.
+
+I'm happiest with messy problems: raw packet captures, nurse rosters across four regions, a TV you can talk to.
 
 <img src="assets/badges/python.svg" height="20" alt="Python"> <img src="assets/badges/go.svg" height="20" alt="Go"> <img src="assets/badges/typescript.svg" height="20" alt="TypeScript"> <img src="assets/badges/fastapi.svg" height="20" alt="FastAPI"> <img src="assets/badges/langgraph.svg" height="20" alt="LangGraph"> <img src="assets/badges/postgresql.svg" height="20" alt="PostgreSQL"> <img src="assets/badges/docker.svg" height="20" alt="Docker"> <img src="assets/badges/kubernetes.svg" height="20" alt="Kubernetes"> <img src="assets/badges/terraform.svg" height="20" alt="Terraform">
 
